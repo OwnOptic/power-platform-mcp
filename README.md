@@ -279,8 +279,7 @@ from a tagged release; uv fetches the code and its dependencies on first launch:
 ```
 
 Set `PA_TENANT_ID` (and `PA_ENV_ID`, `AZURE_CONFIG_DIR` if you use them) as environment
-variables, since there is no `.env` next to the code in this mode. This is how the Witivio
-agent delivery kit ships the servers.
+variables, since there is no `.env` next to the code in this mode.
 
 ### Let Claude install it
 
